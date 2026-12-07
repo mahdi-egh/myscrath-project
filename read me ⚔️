@@ -1,25 +1,65 @@
-سلام 👋
-این یه پروژه‌ی ساده و سرگرم‌کننده با Scratch هست که برای تمرین خلاقیت و ساخت بازی طراحی شده.
-هدفم از ساختنش هم بیشتر یادگیری، تجربه کردن ایده‌های مختلف و سرگرمی بوده.
+# 🎮 Scratch Adventure Game
 
-ویژگی‌ها ✨
+Hi there! 👋
 
-ساخته‌شده با محیط تصویری و جذاب Scratch
+This is a simple and fun project built with **Scratch**, designed to explore creativity and game development.
 
-الهام‌گرفته از فضای بازی‌های ماجراجویانه
+The main goal of this project was to learn, experiment with different ideas, and have fun while creating an interactive game.
 
-دارای کاراکترها و انیمیشن‌های اختصاصی
+## ✨ Features
 
-قابلیت تغییر و توسعه برای کسانی که دوست دارن ایده‌هاشون رو پیاده کنن
+- Built with the visual and beginner-friendly Scratch environment.
+- Inspired by adventure-style games.
+- Includes custom characters and animations.
+- Easy to modify, customize, and extend.
+- A great starting point for learning programming and game development.
+- Fun and accessible for all ages.
 
-مناسب برای کسانی که می‌خوان برنامه‌نویسی و طراحی بازی رو به شکل ساده‌تر یاد بگیرن
+## 🚀 How to Use
 
-سرگرم‌کننده و قابل اجرا برای همه‌ی سنین
+You can run this project directly on the Scratch website or use the downloadable project file.
 
-توضیحات
+### Option 1: Run Online
 
-این پروژه بیشتر برای یادگیری و لذت بردن ساخته شده و خوشحال می‌شم هر کسی ایده‌ای داشت، تغییرش بده یا گسترش بده.
+1. Download the `.sb3` project file from this repository.
+2. Visit the [Scratch Website](https://scratch.mit.edu/).
+3. Click on **Create**.
+4. In the Scratch editor, select **File → Load from your computer**.
+5. Choose the downloaded `.sb3` file.
+6. Once the project loads, click the **Green Flag** button to start playing!
 
-اگر دوست داشتید می‌تونید ریپازیتوری رو Fork کنید و نسخه‌ی خودتون از بازی رو بسازید.
-همچنین خیلی خوشحال می‌شم ایده‌هاتون رو با من به اشتراک بذارید 🌱
-https://www.linkedin.com/in/mehdi-eghdamdoust-949a93192/
+### Option 2: Run with Scratch Desktop
+
+1. Download and install [Scratch Desktop](https://scratch.mit.edu/download).
+2. Open the Scratch application.
+3. Select **File → Load from your computer**.
+4. Choose the downloaded `.sb3` file.
+5. Click the Green Flag to run the game.
+
+## 📖 About the Project
+
+This project was mainly created for learning and enjoyment.
+
+Feel free to explore the project, modify its code, experiment with its features, or build your own version of the game.
+
+## 🤝 Contributions
+
+Contributions and creative ideas are always welcome!
+
+If you have an idea for improving the game:
+
+- Fork this repository.
+- Make your changes.
+- Share your ideas or improvements.
+
+I'd be happy to see how you expand this project! 🌱
+
+## 📬 Connect with Me
+
+Feel free to connect with me on LinkedIn:
+
+[**Mahdi Eghdamdoust – LinkedIn**](https://www.linkedin.com/in/mahdi-eghdamdoust-949a93192/)
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
